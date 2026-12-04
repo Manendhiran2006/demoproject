@@ -1,0 +1,4 @@
+class Solution:
+    def permuteUnique(self, nums: list[int]) -> list[list[int]]:
+        from itertools import permutations
+        return list(set(permutations(nums)))
